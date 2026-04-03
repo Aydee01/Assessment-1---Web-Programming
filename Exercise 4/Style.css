@@ -1,0 +1,107 @@
+body {
+    min-height: 100vh;                                  /*keeps the footer in the bottom of the page*/                      
+    margin: 0;
+    display: flex;
+    flex-direction: column;                             /*vertical alignment of contents*/
+}
+
+header {
+    display: flex;                                      /*design for the header*/
+    font-family: Tahoma, sans-serif;
+    background-color: #17072b;
+    color: white;
+    margin: 0px;
+    flex-direction: column;                             
+    justify-content: center;
+}
+h1 {                                                    /*desisgns header title text*/  
+    margin: 0;
+    padding-top: 16px;
+    text-align: center;
+    font-size: 3em;
+    text-decoration: underline;
+}
+
+nav ul {                                                 /*Arranges the area for the nav list*/
+    display: flex;
+    margin: 0%;
+    padding: 0.5em;
+    justify-content: center;
+    list-style: none;
+    gap: 25px;
+}
+
+li a {                                                   /*Design for the nav links text*/
+    color: white;
+    text-decoration: none;
+    font-size: 2em;
+}
+
+main {                                                  /*Arranges the area for the main section of the page*/
+    display: flex;
+    font-family: Arial, sans-serif;
+    
+    margin-top: 1em;                                   
+    margin-left: 1em;
+    margin-bottom: auto;
+    gap: 24px;
+    justify-content: flex-start;                        /*aligns the page to the left*/
+
+}
+/* ~ ~ ~ ~ ~ Welcome Screen  ~ ~ ~ ~ ~  */
+.welcomeScreen {
+    display: flex;                                      /*welcome section of the main section*/
+    flex-direction: column;
+    padding-top: 1em;
+    padding-left: 1em;
+}
+h2 {                                                    /*welcome title*/
+    margin: 0;
+    font-size: 2em;
+    text-decoration: underline;
+}
+
+/* ~ ~ ~ ~ ~ Aside  ~ ~ ~ ~ ~  */
+.sideBar {                                              /*main aside area*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 1em;
+    background-color: #172d67;
+    color: white;
+}
+.lineUp {                                               /*arranging sidebar area*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.lineUp ul {                                            /*arranging the sidebar list*/
+    padding: 0%;
+    margin: 0;
+    gap: 1em;
+    list-style: none;
+}
+
+.lineUp ul li {                                         /*small arrangement on list items*/
+    list-style-position: inside;
+    justify-self: start;
+    margin-top: 1.5em;
+    font-size: 1.5em;
+}
+
+.images {                                               /*images on the sidebar*/
+    display: flex ;
+    gap: .5em;
+}
+
+footer {                                                /*design for the footer*/
+    display: flex;
+    min-height: 50px;
+    justify-content: center;
+    font-family: Tahoma, sans-serif;
+    background-color: #8c15e9;
+    color: white;
+}

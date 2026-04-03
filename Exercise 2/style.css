@@ -1,0 +1,427 @@
+body {                                          
+    margin: 0px;
+    height: 100vh;                        /*height to fill the whole screen*/      
+    background-color: black;
+}
+header {
+    display: flex;
+    padding-left: 1em;                    /*padding to add an offset to the sides of the navbar*/
+    padding-right: 1em;
+    background-color: rgb(23, 72, 101);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;       /*splits the elements inside the navbar by adding a space between and pushing each element to opposite ends*/
+    align-items: center;                  /*vertical alignment of the Navlinks*/
+    width: 100%;                          /*stretches the width of the navbar across the header*/
+    margin: 0.5em;
+}
+
+a {
+    text-decoration: none;                /*removes the underline from links*/
+}
+
+.title p {                                /*turns all the text in the nav bar into the following*/  
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0px;                          /*removes all margins and paddings that the default <p> may have*/
+    padding: 0px;
+}
+
+.nav-links {                                  
+    display: flex;                        /*arranges the navlinks into a horizontal display*/
+    padding: 0px;
+    margin: 0px;
+    list-style: none;                     /*removes the indented points in a list*/
+    gap: 1em;
+}
+
+.nav-links li a {                         /*turns all the text in the navlinks into the following*/
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links li a:hover {                   /*adds a hover effect on the navlinks*/
+    transition: color 0.3s;
+    color: aquamarine;
+}
+
+.line {                                   /*simple line decor to add as design*/
+    background-color: white;            
+    height: 1px;
+    width: fill;
+}
+
+main {
+    display: flex;                                       
+    flex-direction: column;               /*arranges the sections into a vertical display*/      
+    margin-left: 20em ;                   /*added margins to thin out the contents of the website*/
+    margin-right: 20em;
+    margin-bottom: 5em;                   /*added margin to create space from the footer*/
+    gap: 8em;                             /*added gap to create spaces between sections*/
+    background-color: black;
+    color: white;
+}
+ /* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Overview Section ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */ 
+.overview {
+    display: flex;
+    flex-direction: column;              /*arranges the contents of overview into a vertical display*/
+    gap: 5em;
+    align-items: center;                 /*horizontal alignment of contents*/ 
+}
+
+.overviewItems {                         /*design for overview contents*/
+    margin-top: 200px;
+    background-color: rgb(92, 91, 89);
+    padding: 2em;
+    border-radius: 8px;
+}
+
+.overviewText {                          /*spacing adjustments*/
+    margin: 0px;
+    margin-right: 25em;
+    margin-top: 1em;
+}
+
+.overviewTitle {                         /*text adjustments*/
+    font-size: 150px;
+    margin: 0px;
+    line-height: 125px;
+}
+
+.officialSite {                          /*text design*/
+    color: white;
+    font-size: 2em;
+}
+
+.officialSite:hover {                    /*hover effect on text*/
+    transition-duration: 0.4s;
+    color: rgb(240, 222, 61);
+}
+ /* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Key Features Section ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */ 
+.features {                             
+    margin-left: 12px;                   /*margins added to thin out key features list*/
+    margin-right: 12px;
+    padding: 0%;
+    display: flex;
+    flex-direction: column;              /*arranges the list into a verical display*/
+    gap: 3em;
+    list-style: none;                    /*removes the indented points in a list*/
+    text-align: justify;                 /*justifies the text*/
+}
+
+.featuresTitle {                         /*text designs on the titles of each feature*/
+    font-size: 150px;
+    margin: 0px;
+    margin-bottom: 32px;
+    line-height: 125px;
+
+}
+
+.feature1 {                              /*design for the 1st feature, aligned to the left*/
+    margin-right: 35em;
+    background-color: rgb(92, 91, 89);
+    padding: 2em;
+    border-radius: 8px;
+}
+
+.feature2 {                              /*design for the 2nd feature, aligned to the 3rd*/
+    margin-left: 35em;
+    background-color: rgb(92, 91, 89);
+    padding: 2em;
+    border-radius: 8px;
+}
+
+.feature3 {                              /*design for the 3rd feature, aligned to the left*/
+    margin-right: 35em;
+    background-color: rgb(92, 91, 89);
+    padding: 2em;
+    border-radius: 8px;
+}
+
+/* ~ ~ ~ ~ hover effects on each feature ~ ~ ~ ~ */ 
+
+.feature1:hover {
+    transition-duration: 0.4s;
+    color: rgb(240, 222, 61);
+}
+
+.feature2:hover {
+    transition-duration: 0.4s;
+    color: rgb(240, 222, 61);
+}
+
+.feature3:hover {
+    transition-duration: 0.4s;
+    color: rgb(240, 222, 61);
+}
+
+/* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Charcters Horizotal Scroll (Left) ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */     /* https://www.youtube.com/watch?v=Reu0hHbis5w&t=589s Tutorial for this css style */
+.characterList {            /* Specific area of the horizontal scroll */
+    width: 100%;            
+    max-width: 100%;        
+    margin-inline: auto;
+    position: relative;     /* makes the class 'character' have its position relative to this class */
+    height: 400px;          /* height of the area matches the height of the 'items' */
+    margin-top: 8px;       
+    overflow: hidden;       /* Hides the moment the animation starts and ends */
+}
+
+@keyframes scrollLeft {     /* keyframe of the scrolling animation */
+    to {
+        left: -280px;       /* end the animation at -280px relative to the 'characterList' */
+    }
+}
+
+.character {                /* Each 'item' in the 'list' assigned a design amd an animation property */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 280px;
+    height: 310px;
+    background-color: rgb(92, 91, 89); 
+    border-radius: 10px;
+    position: absolute;     /* position will only follow its own absolute position, in this instance; relative to 'characterList' */
+    left: 100%;             /* starts the 'items' left of the 'characterList' and moves it 100% to the right */
+    animation-name: scrollLeft;             /* follows the keyframe */
+    animation-duration: 30s;                /* time it takes for the character to move from right to left */
+    animation-timing-function: linear;      /* keeps a linear speed for the animation */
+    animation-iteration-count: infinite;    /* repeats the animation infinitely */
+    color: wheat;       
+    text-align: center;
+}
+
+/* animation delay to prevent the characters from stacking from eachother */
+.Ch1 { /* Wretch */
+    animation-delay: calc(30s / 5 * (5 - 1) * -1); /* animation delay of -54 */
+}
+.Ch2 { /* Prophet */
+    animation-delay: calc(30s / 5* (5 - 2) * -1);  /* animation delay of -48 */
+}
+.Ch3 { /* Confessor */
+    animation-delay: calc(30s / 5 * (5 - 3) * -1); /* animation delay of -42 */
+}
+.Ch4 { /* Astrologer */
+    animation-delay: calc(30s / 5 * (5 - 4) * -1); /* animation delay of -36 */
+}
+.Ch5 { /* Bandit */
+    animation-delay: calc(30s / 5 * (5 - 5) * -1); /* animation delay of -30 */
+}
+/* These delays are calculated by finding the time needed for the amount of 'characters' in the 'list' 
+and arranging it based on the position of the characters.  This is done by taking the duration of the 
+animation time and dividing it by the amount of total 'items', it will then be multiplied by the total
+'items' subtracted by the position of the specific 'item' in the 'list'. This delay will then properly 
+put the placement of the 'items' seperated evenly and scrolling right accordingly */
+
+
+/* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Charcters Horizotal Scroll (Right) ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */
+/* The same concept as the previous Horizontal scroller except it's moving from left to right */
+.characterList1 {
+    width: 100%;
+    max-width: 100%;
+    margin-inline: auto;
+    position: relative;
+    height: 310px;
+    margin-top: 5px;
+    overflow: hidden;  
+}
+
+@keyframes scrollRight {
+    to {
+        right: -280px;      /* Changes the end animation to the right relative to the 'characterList1' */
+    }
+}
+
+.character1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 280px;
+    height: 310px;
+    background-color: rgb(92, 91, 89);
+    border-radius: 10px;
+    position: absolute;
+    right: 100%;            /* starts the 'items' right of the 'characterList' and moves it 100% to the left */
+    animation-name: scrollRight;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    color: wheat;
+    text-align: center;
+}
+
+.Ch6 { /* Prisoner */
+    animation-delay: calc(30s / 5 * (5 - 1) * -1);
+}
+.Ch7 { /* Vagabond */
+    animation-delay: calc(30s / 5 * (5 - 2) * -1);
+}
+.Ch8 { /* Warrior */
+    animation-delay: calc(30s / 5 * (5 - 3) * -1);
+}
+.Ch9 { /* Hero */
+    animation-delay: calc(30s / 5 * (5 - 4) * -1);
+}
+.Ch10 { /* Samurai */
+    animation-delay: calc(30s / 5 * (5 - 5) * -1);
+}
+
+/* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Review Section ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */
+.reviewScreen {                                 /*design for the review section background*/
+    display: flex;
+    flex-direction: column;                     
+    background-color: rgb(92, 91, 89);
+    padding: 2em;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 8PX;
+}
+
+.reviewTitle {                                  /*text adjustments*/
+    display: flex;
+    gap: 9px;
+    font-size: 2em;
+}
+.logo {
+    font-family: arial, sans-serif;
+    font-weight: bold;
+}
+
+.reviewScreen ul {                              /*vetical arrangment display*/    
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    list-style: none;
+}
+
+.rev {                                          /*design on each review background*/
+    background-color: #F2F2F2;
+    padding: 1em;
+    border-radius: 4px;
+}
+
+.upper {                                        /*header design on the review (score and author)*/
+    display: flex;
+    justify-items: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.score {                                        /*design on the score trying to match metecritics own design*/
+    display: flex;
+    background-color: #00CE7A;
+    height: 50px;
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: black;
+    font-size: 20px;
+    font-weight: 750;
+}
+
+.score2 {                                       /*alternative score design for lower scores*/
+    display: flex;
+    background-color: #FFBD3F;
+    height: 50px;
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: black;
+    font-size: 20px;
+    font-weight: 750;
+}
+
+.author {                                       /*text design*/
+    color: black;
+    font-weight: bold;
+}
+
+.reviewScreen ul li {                           /*thin out the reviews to the left*/                
+    margin-right: 25em;
+}
+
+.reviewText {                                   /*text design*/
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+}
+
+.btn {                                          /*button design to link to the original review*/
+    margin-top: 5px;
+    background-color: #3d3d3d;
+    color: white;
+    padding: 0.5em;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn:hover {                                    /*hover effect on the button*/
+    transition-duration: 0.2s;
+    background-color: #808080;
+    color: white;
+}
+
+.metaBox {                                      /*background for the overall review of Elden ring*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #d9d9d9;
+    margin-left: 40px;
+    margin-right: 25em; 
+    padding: 1.5em;
+    border: solid;
+    border-radius: 8px;
+    color: black;
+}
+
+.metaLeft {                                    /*area of the overall score rating design*/ 
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.metaScore {                                  /*design for the overall score rating*/
+    background-color: #00CE7A;
+    color: black;
+    font-size: 2em;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.metaLabel {                                  /*title of the overall score*/
+    font-size: 0.8em;
+    letter-spacing: 2px;
+    margin: 0;
+    color: gray;
+}
+
+.metaDesc {                                   /*description of the overall score*/
+    margin: 0;
+    font-weight: bold;
+}
+
+.btn1 {                                       /*button design for the link to the original metacritic review site*/
+    text-align: center;
+    margin-top: 5px;
+    background-color: #3d3d3d;
+    color: white;
+    padding: 0.5em;
+    border-radius: 8px;
+    text-decoration: none;
+}
+.btn1:hover {                                 /*hover effect for the button*/
+    transition-duration: 0.2s;
+    background-color: #808080;
+    color: white;
+}
+
+.footer {                                     /*simple footer design*/
+    padding: 1em;
+    background-color: rgb(23, 72, 101);
+    color: white;
+    text-align: center;
+}

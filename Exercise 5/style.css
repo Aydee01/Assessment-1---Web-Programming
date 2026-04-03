@@ -1,0 +1,58 @@
+body {                                              /*removes body margins and stretches the body accross the whole page*/
+    margin: 0px;
+    height: 100vh;                      
+}
+
+main{                                               /*centers the contents of the page*/
+    margin: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+
+.column {                                           /*main div for the contents*/
+    display: flex;
+    flex-direction: column;                         /*vertical alignment*/
+    height: 100vh;                                  
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    width: fit-content;
+    margin: 0%;
+}
+p {                                                 /*design for text*/
+    margin: 0px;
+    letter-spacing: 1em;
+    font-weight: bold;
+}
+.text {                                             /*splits the quote text and the author name on two ends*/
+    display: flex;
+    justify-content: space-between;
+    margin:0px;
+    width: 640px;
+    
+}
+.text p {                                           /*design for the quote text*/
+    margin: 0%;
+    margin-top: 1em;
+    margin-left:1px;
+
+    font-weight: 100;
+    font-size: 0.5em;
+}
+#rightText {                                        /*text design for author name*/
+    text-align: right;
+
+}
+#leftText {                                         /*text design for the quote*/
+    letter-spacing: 3px;
+}
+.video {                                            /*design for video*/
+    max-width: 640px;
+    height: auto;
+    margin-top:1em;
+    border: solid;
+    border-color: white ;
+    cursor: pointer;
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Filters</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="title">CSS Filters</div>
+            <ul class="nav-links">
+                
+            </ul>
+        </nav>
+    </header>
+
+    <main>    
+        <section>    
+            <div class="grid-container">                                                        <!--Grid Container for image cards-->
+                <div class="item">                                                              <!--First image in the grid-->
+                    <h1>Iris</h1>
+                    <img title="Iris" id="Iris" src="Images - Flowers/pexels-daphne-l-2157258618-34630705.jpg" alt="An image of an Iris">   <!--First Image-->
+                    <div class="credit">
+                        <p>Credit: Daphne L. </p> 
+                        <a href="https://www.pexels.com/photo/vibrant-purple-irises-in-bloom-outdoors-34630705/"><p>Source: Pexels </p></a> <!--Link to original image source-->
+                    </div>
+                    <div class="grid-container1">                                               <!--Grid container for the buttons for filter adjustment-->
+                        <div class="filter brighteness">                                        <!--Brightness filter-->
+                            <p>Brightness</p>
+                        </div>
+                        <div class="bri1">                                                      <!--Button for brightness increase-->
+                            <button onclick="briIncrease()">+25 Brightness</button>
+                        </div>
+                        <div class="bri2">                                                      <!--Button for brightness decrease-->
+                            <button onclick="briDecrease()">-25 Brightness</button>
+                        </div>
+                        <div class="filter contrast">                                           <!--Contrast filter-->
+                            <p>Contrast</p>
+                        </div>
+                        <div class="con1">                                                      <!--Button for contrast increase-->
+                            <button onclick="conIncrease()">+25 Contrast</button>
+                        </div>
+                        <div class="con2">                                                      <!--Button for contrast decrease-->
+                            <button onclick="conDecrease()">-25 Contrast</button>
+                        </div>
+                        <div class="filter grayscale">                                          <!--Grayscale Filter-->
+                            <p>Grayscale</p>
+                        </div>
+                        <div class="gry1">                                                      <!--Button for grayscale increase-->
+                            <button onclick="gryIncrease()">+25 Grayscale</button>
+                        </div>
+                        <div class="gry2">                                                      <!--Button for grayscale decrease-->
+                            <button onclick="gryDecrease()">-25 Grayscale</button>
+                        </div>
+                        <div class="reset">                                                     <!--Button for resetting filter-->
+                            <button onclick="imgReset()"> Reset </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">                                                              <!--Second image in the grid-->
+                    <h1>Orchid</h1>
+                    <img title="Orchid" id="Orchid" src="Images - Flowers/pexels-mick-martin-190281-11296067.jpg" alt="An image of an Orchid">  <!--Second Image-->
+                    <div class="credit">
+                        <p>Credit: Mick M. </p> 
+                        <a href="https://www.pexels.com/photo/close-up-photo-of-a-flower-11296067/"><p>Source: Pexels </p></a>                  <!--Link to original image-->
+                    </div>
+                    <div class="grid-container1">                                               <!--Grid container for the buttons for filter adjustment-->
+                        <div class="filter brighteness">                                        <!--each buttons serve the same purpose buttons grid as the previous -->
+                            <p>Brightness</p>
+                        </div>
+                        <div class="bri1">
+                            <button onclick="briIncrease1()">+25 Brightness</button>
+                        </div>
+                        <div class="bri2">
+                            <button onclick="briDecrease1()">-25 Brightness</button>
+                        </div>
+                        <div class="filter contrast">
+                            <p>Contrast</p>
+                        </div>
+                        <div class="con1">
+                            <button onclick="conIncrease1()">+25 Contrast</button>
+                        </div>
+                        <div class="con2">
+                            <button onclick="conDecrease1()">-25 Contrast</button>
+                        </div>
+                        <div class="filter grayscale">
+                            <p>Grayscale</p>
+                        </div>
+                        <div class="gry1">
+                            <button onclick="gryIncrease1()">+25 Grayscale</button>
+                        </div>
+                        <div class="gry2">
+                            <button onclick="gryDecrease1()">-25 Grayscale</button>
+                        </div>
+                        <div class="reset">
+                            <button onclick="imgReset1()"> Reset </button>
+                        </div>
+                    </div>    
+                </div>    
+                <div class="item">                                                              <!--Third image in the grid-->
+                    <h1>Spider Lily</h1>
+                    <img title="Spider Lily" id="Lily" src="Images - Flowers/pexels-2150004052-33986749.jpg" alt="An image of a Spider Lily">           <!--Third Image-->
+                    <div class="credit">
+                        <p>Credit: 坤林 刘 </p> 
+                        <a href="https://www.pexels.com/photo/close-up-of-vibrant-red-spider-lily-in-full-bloom-33986749/"><p>Source: Pexels </p></a>   <!--Link to original image-->
+                    </div>
+                    <div class="grid-container1">                                               <!--Grid container for the buttons for filter adjustment-->
+                        <div class="filter brighteness">                                        <!--each buttons serve the same purpose buttons grid as the previous -->
+                            <p>Brightness</p>
+                        </div>
+                        <div class="bri1">
+                            <button onclick="briIncrease2()">+25 Brightness</button>
+                        </div>
+                        <div class="bri2">
+                            <button onclick="briDecrease2()">-25 Brightness</button>
+                        </div>
+                        <div class="filter contrast">
+                            <p>Contrast</p>
+                        </div>
+                        <div class="con1">
+                            <button onclick="conIncrease2()">+25 Contrast</button>
+                        </div>
+                        <div class="con2">
+                            <button onclick="conDecrease2()">-25 Contrast</button>
+                        </div>
+                        <div class="filter grayscale">
+                            <p>Grayscale</p>
+                        </div>
+                        <div class="gry1">
+                            <button onclick="gryIncrease2()">+25 Grayscale</button>
+                        </div>
+                        <div class="gry2">
+                            <button onclick="gryDecrease2()">-25 Grayscale</button>
+                        </div>
+                        <div class="reset">
+                            <button onclick="imgReset2()"> Reset </button>
+                        </div>
+                    </div>
+                    <p>NOTE: the third image has a different aspect ratio as the first two images</p>                   <!--Exercise 3 requirements of keeping the same aspect ratio-->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>                                                                                                            <!--Simple Footer-->
+        <div class="footer">Aydee 2026</div>
+    </footer>
+    <script src="script.js"></script>    
+</body>
+</html>

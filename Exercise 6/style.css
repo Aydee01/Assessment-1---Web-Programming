@@ -1,0 +1,108 @@
+body {                                                            /* body stretched accross the screen */
+    margin: 0px;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;                    /* set teh default text font */
+}
+
+.navbar {                                                           /*design for the nav bar */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(23, 72, 101);
+    padding: 0.5em 1em;
+    color: white;
+
+}
+
+.title {                                                            /* design for the title */
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+h3 {                                                                /* text for each input */
+    margin: 0px;
+    color:rgb(39, 61, 61);
+}
+
+main {                                                              /* content moved to the top left so it looks like a small tab for a quick caculator in a whole website*/
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    margin-left: 1em ;
+    font-weight: bolder;
+    height: 400px;
+}
+
+.screen {                                                           /* main area of content */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    width: 333px;
+    height: 100%;
+    padding: 1.5em;
+    background-color: aquamarine;
+}
+
+.userInput {                                                        /* design for the user input area */
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    max-width: 332.5px;
+    
+}
+
+.costSection {                                                      /* design for the first input tab */
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.amountSection {                                                    /* design for the second input tab */
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    margin-bottom: 0.5em ;
+}
+
+input {                                                                 /* design for inputs */
+    background-color: rgb(84, 104, 104);
+    border-radius: 8px;
+    border-color:rgb(39, 61, 61);
+    padding: 0px;
+    padding-left: 0.5em;
+    height: 3em;
+    width: auto;
+    color: white;
+    font-weight: bold;                                                  
+}
+
+input:focus {                                                           /* applies a highlight effect when data is inputed*/
+    outline: none;                                                      /* removes default blue outline */
+    background-color: rgb(72, 82, 221);
+    color: white;
+    box-shadow: 0 0 8px rgba(44, 123, 229, 0.6);                      /*applies shadow with a size of 8px*/
+}
+
+button {
+    height: 2em;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border: none;
+    background-color: rgb(23, 72, 101);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition-duration: 0.4s;
+}
+
+button:hover{                                                           /* hover effect on the button */
+    background-color: rgb(72, 82, 221);
+    color: black;
+}
+button:active{                                                          /* an effect that reacts when the button is pressed */
+    background-color: white;
+}

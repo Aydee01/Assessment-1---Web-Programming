@@ -1,0 +1,160 @@
+body {
+    margin: 0px;                                /* removes default browser margin */
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: white;                             /* default text color */
+}
+
+header {
+    margin-bottom: 1em;                         /* added space below navbar */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;             /* pushes title left and links right */
+    align-items: center;                        /* vertical alignment */
+    background-color: rgb(23, 72, 101);
+    padding: 0.5em 1em;                         /* spacing inside navbar */
+    color: white;
+}
+
+.title {
+    font-weight: bold;
+    font-size: 1.2em;                           /* slightly larger title */
+}
+
+/* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Image Grid Section ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */
+/* em - relative unit based on current font size */
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 756px 756px 756px;   /* fixed as a three column layout */
+    grid-auto-rows: auto;                       /* adjusts row height automatically */
+    gap: 1em;
+    justify-content: center;                    /* centers grid */
+    transform: scale(0.75);                     /* scales entire layout */
+    transform-origin: top center;               /* keeps scaling centered */
+}
+
+.item {                                         /* design for the image cards */
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    background-color: rgb(0, 157, 255);
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+}
+
+/* image sizes (kept fixed for layout consistency) */
+
+#Iris{
+    width: 720px;
+    height: 480px;
+    border-radius: 8px;
+    margin-bottom: 3.5em;                       /* space before credits */
+}
+
+#Orchid{
+    width: 720px;
+    height: 480px;
+    border-radius: 8px;
+    margin-bottom: 3.5em;
+}
+
+#Lily{
+    width: 720px;
+    height: 536px;                              /* different aspect ratio */
+    border-radius: 8px;
+}
+
+
+/* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Image Credit Section ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */
+
+.credit {                                       /* area for the image credits */
+    height: 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 1em;
+    margin-right: 1em;
+    background-color: rgb(161, 184, 226);
+    border-radius: 8px;
+}
+
+.credit p {                                     /* design for the credits text */
+    margin: 1em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;                       
+    color: black;
+}
+
+
+/* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Filter Controls Section ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */
+
+.grid-container1 {
+    display: grid;                              /* grid display */
+    grid-template-columns: 360px 172px 172px;   /* Creates a label and two buttons */
+    grid-template-rows: 100px 100px 100px 100px;/* arranges the row heights */
+    gap: 0.5em;
+    justify-content: center;
+    padding-top: .5em;
+    margin-bottom: 1em;
+}
+
+
+
+a:hover p {                                     /* hover effect for link text inside credits */
+  color: white;
+}
+
+.filter {                                       /* design for the labels of the filters */
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(78, 102, 146);
+    color: white;
+    
+    display: grid;
+    place-items: center;                        
+}
+
+.filter p {
+    margin: 0;                                  /* removes default spacing of the filter labels*/
+}
+
+
+/* ~ ~ ~ ~ Buttons ~ ~ ~ ~ */
+
+button {                                        /* button design */
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border: none;
+    background-color: rgb(23, 72, 101);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;                          
+    transition-duration: 0.4s;
+}
+
+button:hover{                                   /* hover effect for the button */
+    background-color: aquamarine;
+    color: black;
+}
+
+.reset {
+    margin-top: 1em;
+    grid-column: 1 / -1;                        /* spans full width */
+}
+
+
+/* ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ Footer ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ */
+
+.footer {                                       /* simple footer design */
+    padding: 1em;
+    background-color: rgb(23, 72, 101);
+    color: white;
+    text-align: center;
+}

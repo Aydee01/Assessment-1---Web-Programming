@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petrol Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="title">PetrolCalculator_</div>
+            <ul class="nav-links">
+                
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="screen">
+            <h1>PETROL CALCULATOR</h1>
+            <div class="userInput">
+
+                <div class="costSection">
+                    <h3>Petrol Cost per Liter:</h3>                                 
+                    <input id="valueA" type="text" placeholder="Cost per Liter">            <!--Input for cost for petrol-->
+                </div>
+
+                <div class="amountSection">
+                    <h3>Liter of Petrol Purchased</h3>
+                    <input id="valueB" type="text" placeholder="Liter Purchased">           <!--Input for liters of petrol purchased-->
+                </div>
+            
+            </div>
+
+            <div class="userInteract">                                                      
+                <button id="btn" onclick="calculatePetrol()">Calculate</button>             <!--Button to calculate the two inputed figures-->
+                <p id="total"></p>                                                          <!--Display for total calculation-->
+            </div>
+
+            <script src="script.js"></script>
+        </div>
+    </main>
+</body>
+</html>

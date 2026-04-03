@@ -1,0 +1,30 @@
+/* All headers' font turned to Tahoma */
+h1, h2, h3, h5 {                            
+    font-family: Tahoma,sans-serif;     
+}
+/* All list items' font turned to Georgia */
+li {
+    font-family: Georgia,serif;
+}
+/*Changing background color and font color while arranging the positioning of all elements*/
+body {
+    background-color: #f0ffa6;
+    color: #47664c;
+    margin:auto;
+    text-align: center;
+}
+ul {
+    display: inline-block;
+    text-align: left;
+}
+ol {
+    display: inline-block;
+    text-align: left;
+}
+/*Line shape made for design*/
+.line {
+    margin: auto;
+    width: 350px;
+    height: 2px;
+    background-color: #47664c;
+}
